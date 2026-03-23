@@ -1,7 +1,0 @@
-# Welcome to the Chemlab wiki!
-
-This is the first time of publishing chemlab onto github!
-
--manywebby
-
-23 March 2026
